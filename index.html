@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a quarter? The hot-potato game</title>
+<meta name="description" content="Two traders selling the same stock pass shares back and forth. A fee of a quarter stops it. Graphs and a worked example.">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #fbfaf7; color: #0b0b0b;
+         font: 18px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; }
+  p { margin: 0 0 16px; }
+  .lede { color: #52514e; margin-bottom: 28px; }
+  figure { margin: 24px 0 8px; }
+  img { width: 100%; height: auto; display: block; background: #fff;
+        border: 1px solid #e1e0d9; border-radius: 6px; }
+  ul.links { list-style: none; padding: 0; margin: 12px 0 0; }
+  ul.links li { margin: 0 0 10px; }
+  a { color: #1b5fb4; }
+  footer { margin-top: 48px; color: #52514e; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Why a quarter?</h1>
+  <p class="lede">A short companion to the paper &ldquo;Critical transaction costs in market impact games
+  with convex decay kernels&rdquo;.</p>
+
+  <p>Put two traders in the same market, both selling the same amount of the same stock. Right after they have
+  both sold, the price is too low, so each one buys a little back to sell again later. The same shares get
+  passed back and forth all day, like a hot potato.</p>
+
+  <p>A small fee on every trade stops it. With a fee of a quarter of the price move that one share causes,
+  everyone just sells.</p>
+
+  <figure>
+    <img src="hot_potato.png" width="1743" height="1244"
+         alt="Bar charts of each trader's trades through the day. With no fee the trades alternate between selling and buying back. With a fee of a quarter every trade is a sell.">
+  </figure>
+
+  <h2>How big does the fee have to be?</h2>
+  <p>The more often the traders trade, the bigger the fee needed to stop the buy-backs. It creeps up towards a
+  quarter and never gets past it, whether the price recovers slowly or quickly.</p>
+
+  <figure>
+    <img src="why_a_quarter.png" width="1722" height="1052"
+         alt="Line chart of the smallest fee that stops the buy-backs against the number of trades in the day. Both lines, for slow and fast price recovery, rise towards 0.25 and stay below it.">
+  </figure>
+
+  <h2>Read more</h2>
+  <ul class="links">
+    <li><a href="https://doi.org/10.5281/zenodo.24979705">The paper, on Zenodo</a></li>
+  </ul>
+
+  <footer>Tobias Coad, December 2026.</footer>
+</main>
+</body>
+</html>
